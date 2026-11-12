@@ -1,3 +1,5 @@
+> **[optionOS](https://optionos.app/)** — Show AI what you mean. Stay in your flow. <!-- optionos -->
+
 ## 🔑 Encoded Relative Path
 
 Encoded Relative path support for Visual Studio Code
